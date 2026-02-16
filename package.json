@@ -1,0 +1,213 @@
+{
+  "name": "miconvert-image-tools",
+  "displayName": "Image Tools: Resize, Convert, WebP, SVG & Base64 – MiConvert",
+  "description": "All-in-one image toolkit: resize, convert (PNG, JPG, WebP, AVIF, SVG), batch process folders, before/after compare, Base64 encode/decode — 100% offline, no tracking",
+  "version": "1.0.0",
+  "publisher": "MiConvert",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huuhuybn/miconvert-image-tools"
+  },
+  "homepage": "https://miconvert.com",
+  "bugs": {
+    "url": "https://github.com/huuhuybn/miconvert-image-tools/issues",
+    "email": "support@miconvert.com"
+  },
+  "author": {
+    "name": "MiConvert",
+    "url": "https://miconvert.com/en/contact"
+  },
+  "qna": "https://miconvert.com/en/contact",
+  "icon": "icons/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters"
+  ],
+  "keywords": [
+    "image resize",
+    "image convert",
+    "webp",
+    "avif",
+    "base64",
+    "svg optimize",
+    "batch image",
+    "image tools",
+    "png to webp",
+    "image compress"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "miconvert.resizeImage",
+        "title": "MiConvert: Resize Image",
+        "icon": "$(arrow-both)"
+      },
+      {
+        "command": "miconvert.convertImage",
+        "title": "MiConvert: Convert Image Format",
+        "icon": "$(sync)"
+      },
+      {
+        "command": "miconvert.encodeBase64",
+        "title": "MiConvert: Encode to Base64",
+        "icon": "$(code)"
+      },
+      {
+        "command": "miconvert.decodeBase64",
+        "title": "MiConvert: Decode Base64 to File",
+        "icon": "$(file-binary)"
+      },
+      {
+        "command": "miconvert.batchResize",
+        "title": "MiConvert: Batch Resize Images",
+        "icon": "$(files)"
+      },
+      {
+        "command": "miconvert.batchConvert",
+        "title": "MiConvert: Batch Convert Images",
+        "icon": "$(files)"
+      },
+      {
+        "command": "miconvert.optimizeSvg",
+        "title": "MiConvert: Optimize SVG in Editor",
+        "icon": "$(edit)"
+      },
+      {
+        "command": "miconvert.showHistory",
+        "title": "MiConvert: Show History",
+        "icon": "$(history)"
+      },
+      {
+        "command": "miconvert.runPreset",
+        "title": "MiConvert: Run Preset",
+        "icon": "$(play)"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "miconvert.resizeImage",
+          "when": "resourceExtname =~ /\\\\.(png|jpg|jpeg|webp|avif|svg)$/i",
+          "group": "miconvert@1"
+        },
+        {
+          "command": "miconvert.convertImage",
+          "when": "resourceExtname =~ /\\\\.(png|jpg|jpeg|webp|avif|svg)$/i",
+          "group": "miconvert@2"
+        },
+        {
+          "command": "miconvert.encodeBase64",
+          "when": "resourceExtname =~ /\\\\.(png|jpg|jpeg|webp|avif|svg|gif|bmp|ico)$/i",
+          "group": "miconvert@3"
+        },
+        {
+          "command": "miconvert.batchResize",
+          "when": "explorerResourceIsFolder",
+          "group": "miconvert@1"
+        },
+        {
+          "command": "miconvert.batchConvert",
+          "when": "explorerResourceIsFolder",
+          "group": "miconvert@2"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "miconvert-sidebar",
+          "title": "MiConvert Tools",
+          "icon": "$(tools)"
+        }
+      ]
+    },
+    "views": {
+      "miconvert-sidebar": [
+        {
+          "id": "miconvertToolsView",
+          "name": "Image Tools"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "MiConvert Image Tools",
+      "properties": {
+        "miconvert.overwriteOriginal": {
+          "type": "boolean",
+          "default": false,
+          "description": "Overwrite the original file instead of creating a new one"
+        },
+        "miconvert.defaultQuality": {
+          "type": "number",
+          "default": 80,
+          "minimum": 1,
+          "maximum": 100,
+          "description": "Default quality for JPG, WebP, and AVIF output (1-100)"
+        },
+        "miconvert.outputSuffix": {
+          "type": "string",
+          "default": "-converted",
+          "description": "Suffix added to output filenames"
+        },
+        "miconvert.maintainAspectRatio": {
+          "type": "boolean",
+          "default": true,
+          "description": "Maintain aspect ratio when resizing"
+        },
+        "miconvert.batchRecursive": {
+          "type": "boolean",
+          "default": true,
+          "description": "Process subfolders recursively in batch operations"
+        },
+        "miconvert.showCompareAfterConvert": {
+          "type": "boolean",
+          "default": true,
+          "description": "Open the before/after compare panel after conversion"
+        },
+        "miconvert.autoOptimizeOnSave": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically optimize images when saving (PNG→WebP, SVG minify)"
+        },
+        "miconvert.defaultResizeMode": {
+          "type": "string",
+          "default": "contain",
+          "enum": [
+            "contain",
+            "cover",
+            "fill",
+            "inside",
+            "outside"
+          ],
+          "description": "Default resize fit mode (contain, cover, fill, inside, outside)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "dependencies": {
+    "sharp": "^0.33.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.3.3"
+  }
+}
