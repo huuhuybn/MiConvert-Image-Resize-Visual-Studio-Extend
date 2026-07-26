@@ -7,11 +7,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/huuhuybn/miconvert-image-tools"
+    "url": "https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend"
   },
-  "homepage": "https://miconvert.com",
+  "homepage": "https://miconvert.com/en/resize-image",
   "bugs": {
-    "url": "https://github.com/huuhuybn/miconvert-image-tools/issues",
+    "url": "https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend/issues",
     "email": "support@miconvert.com"
   },
   "author": {
