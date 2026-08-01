@@ -2,7 +2,7 @@
   "name": "miconvert-image-tools",
   "displayName": "Image Tools: Resize, Convert, WebP, SVG & Base64 – MiConvert",
   "description": "All-in-one image toolkit: resize, convert (PNG, JPG, WebP, AVIF, SVG), batch process folders, before/after compare, Base64 encode/decode — 100% offline, no tracking",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "MiConvert",
   "license": "MIT",
   "repository": {

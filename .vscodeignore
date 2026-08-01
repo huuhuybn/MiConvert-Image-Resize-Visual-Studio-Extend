@@ -6,4 +6,9 @@ tsconfig.json
 **/*.ts
 **/*.map
 node_modules/**
+# sharp is a native module and is loaded at runtime, so it has to ship inside the
+# .vsix. Since 0.33 the bindings live in separate @img/sharp-<platform> packages,
+# not inside sharp/ — re-including only sharp/** produced a package with zero
+# .node binaries, so the module failed to load on every platform.
 !node_modules/sharp/**
+!node_modules/@img/**
