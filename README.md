@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  <a href="https://miconvert.com">🌐 Website</a> •
+  <a href="https://miconvert.com?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools">🌐 Website</a> •
   <a href="https://marketplace.visualstudio.com/items?itemName=MiConvert.miconvert-image-tools">📦 VS Code Marketplace</a> •
-  <a href="https://miconvert.com/en/contact">📞 Contact</a> •
+  <a href="https://miconvert.com/en/contact?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools">📞 Contact</a> •
   <a href="https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend/issues">🐛 Report Bug</a>
 </p>
 
@@ -285,8 +285,8 @@ Det ultimata bildverktygspaketet för VS Code. Ändra storlek, konvertera format
 
 | Channel | Link |
 |---|---|
-| 🌐 **Website** | [miconvert.com](https://miconvert.com) |
-| 📞 **Contact** | [miconvert.com/en/contact](https://miconvert.com/en/contact) |
+| 🌐 **Website** | [miconvert.com](https://miconvert.com?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools) |
+| 📞 **Contact** | [miconvert.com/en/contact](https://miconvert.com/en/contact?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools) |
 | 🐛 **Bug Reports** | [GitHub Issues](https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend/issues) |
 | 📧 **Email** | support@miconvert.com |
 | 📦 **VS Code Marketplace** | [Install Extension](https://marketplace.visualstudio.com/items?itemName=MiConvert.miconvert-image-tools) |
@@ -297,7 +297,7 @@ Det ultimata bildverktygspaketet för VS Code. Ändra storlek, konvertera format
 
 | Product | Description | Link |
 |---|---|---|
-| 🌐 **MiConvert Web** | Online file converter | [miconvert.com](https://miconvert.com) |
+| 🌐 **MiConvert Web** | Online file converter | [miconvert.com](https://miconvert.com?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools) |
 | 🖼️ **Image Tools** (this) | VS Code image toolkit | [Marketplace](https://marketplace.visualstudio.com/items?itemName=MiConvert.miconvert-image-tools) |
 | 🎯 **Icon Generator** | App icon generator for iOS, Android, Web | [Marketplace](https://marketplace.visualstudio.com/items?itemName=MiConvert.miconvert-icon-generator) |
 | 🧩 **Browser Extension** | Quick format conversion from browser | [Chrome](https://chromewebstore.google.com) / [Firefox](https://addons.mozilla.org) |
@@ -330,6 +330,6 @@ A: No hard limit. Processing is done locally via Sharp (C++ native) so even larg
 ---
 
 <p align="center">
-  Part of the <a href="https://miconvert.com">MiConvert Developer Tools</a> ecosystem.<br>
+  Part of the <a href="https://miconvert.com?utm_source=vscode&utm_medium=readme&utm_campaign=vscode-image-tools">MiConvert Developer Tools</a> ecosystem.<br>
   Made with ❤️ for developers worldwide.
 </p>

@@ -9,16 +9,16 @@
     "type": "git",
     "url": "https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend"
   },
-  "homepage": "https://miconvert.com/en/resize-image",
+  "homepage": "https://miconvert.com/en/resize-image?utm_source=vscode&utm_medium=listing&utm_campaign=vscode-image-tools",
   "bugs": {
     "url": "https://github.com/huuhuybn/MiConvert-Image-Resize-Visual-Studio-Extend/issues",
     "email": "support@miconvert.com"
   },
   "author": {
     "name": "MiConvert",
-    "url": "https://miconvert.com/en/contact"
+    "url": "https://miconvert.com/en/contact?utm_source=vscode&utm_medium=listing&utm_campaign=vscode-image-tools"
   },
-  "qna": "https://miconvert.com/en/contact",
+  "qna": "https://miconvert.com/en/contact?utm_source=vscode&utm_medium=listing&utm_campaign=vscode-image-tools",
   "icon": "icons/icon.png",
   "galleryBanner": {
     "color": "#1e1e1e",
